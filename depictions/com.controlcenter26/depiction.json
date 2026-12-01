@@ -26,7 +26,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1"
+          "text": "1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -49,6 +49,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### Fixes\n- Control Center no longer crashes SpringBoard into safe mode when an app such as WhatsApp or LINE opens the camera.\n- The Page modules now declare the Control Center module protocols, so the system accepts them.\n- A module whose class is no longer valid is skipped instead of crashing SpringBoard. Logged under subsystem `com.controlcenter26`, category `modules`.\n\n### Packaging\n- Package `com.controlcenter26` 1.2 for roothide (arm64e) and rootless (arm64 and arm64e).",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.1"
