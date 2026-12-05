@@ -51,6 +51,15 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.0.3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Amazon's app is no longer recoloured by Nig, so its white product photos stay white.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.0.2"
         },
         {
