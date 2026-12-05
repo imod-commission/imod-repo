@@ -55,7 +55,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Amazon's app is no longer recoloured by Nig, so its white product photos stay white.",
+          "markdown": "- Logo lift no longer speckles opaque photos.",
           "useSpacing": true
         },
         {
